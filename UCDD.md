@@ -67,7 +67,3 @@ Oracle's collaboration Suite (Email, Calendar, Web Conference, Content)
 ## OPC
 
 Oracle Public Cloud
-
-## UCDD
-
-User-contributed Deoraclize Database
