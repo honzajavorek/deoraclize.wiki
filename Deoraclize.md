@@ -6,7 +6,7 @@ A company Oracle decided to acquire.
 
 ## Almad
 
-An human aspiring to become a !deoraclize bot
+An human aspiring to become a deoraclize bot
 
 ## CIC
 
