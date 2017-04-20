@@ -1,5 +1,13 @@
 Community-maintained list of Oracle-related abbreviations and acronyms. Feel free to contribute!
 
+## Apiary
+
+A company Oracle decided to acquire.
+
+## Almad
+
+An human aspiring to become a !deoraclize bot
+
 ## CIC
 
 Change in Control
